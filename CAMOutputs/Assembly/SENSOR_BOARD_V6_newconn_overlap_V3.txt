@@ -1,0 +1,5 @@
+Partlist exported from C:/Users/crsap/Dropbox/Research Projects/Saikat/SENSOR_BOARD_V6_newconn_overlap_V3.sch at 5/30/2024 5:06 PM
+
+Qty Value      Device     Package            Parts                                                         Description    COPYRIGHT                                                MANUFACTURER_PART_NUMBER MFR_NAME                   
+2   2005280120 2005280120 CON_2005280120_MOL J1, J3                                                                       Copyright (C) 2024 Ultra Librarian. All rights reserved. 2005280120               Molex Connector Corporation
+12  SEN0294    SEN0294    SEN0294            U$1, U$2, U$3, U$4, U$5, U$6, U$7, U$8, U$9, U$10, U$11, U$12 SEN0294 Sensor                                                                                                              

@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2024-05-30T22:06:16Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.6.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "SENSOR_BOARD_V6_newconn_overlap_V3"
+        },
+        "Owner": "Charlotte Sappo <charlotte.r.sappo@vanderbilt.edu>",
+        "Size": {
+            "X": 216,
+            "Y": 329.7
+        }
+    }
+}
